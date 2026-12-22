@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="수학 강사 프로필 - 수학의 원리를 이해하고, 실력으로 성장하도록">
+  <title>수학 강사 프로필</title>
+  <style>
+    :root {
+      --navy: #172b46;
+      --blue: #426b96;
+      --ink: #202a36;
+      --muted: #667486;
+      --line: #e2e8ef;
+      --paper: #ffffff;
+      --bg: #f3f6f9;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Pretendard", "Noto Sans KR", "Malgun Gothic", sans-serif;
+      line-height: 1.7;
+      word-break: keep-all;
+    }
+    .page {
+      width: min(900px, calc(100% - 32px));
+      margin: 48px auto;
+      background: var(--paper);
+      box-shadow: 0 18px 55px rgba(23, 43, 70, .09);
+      border-radius: 18px;
+      overflow: hidden;
+    }
+    .hero {
+      background: var(--navy);
+      color: white;
+      padding: 54px 60px 48px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 32px;
+    }
+    .eyebrow {
+      margin: 0 0 12px;
+      color: #b9cde2;
+      font-size: .78rem;
+      letter-spacing: .16em;
+      font-weight: 700;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(2rem, 5vw, 3rem);
+      letter-spacing: -.04em;
+      line-height: 1.2;
+    }
+    .role { margin: 13px 0 0; color: #d8e3ef; font-size: 1.05rem; }
+    .headline {
+      margin: 28px 0 0;
+      font-size: clamp(1.05rem, 2.6vw, 1.35rem);
+      font-weight: 600;
+      line-height: 1.55;
+    }
+    .photo {
+      flex: 0 0 150px;
+      width: 150px;
+      height: 190px;
+      border: 1px solid rgba(255,255,255,.28);
+      border-radius: 12px;
+      background: rgba(255,255,255,.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #d8e3ef;
+      text-align: center;
+      font-size: .85rem;
+      overflow: hidden;
+    }
+    .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    main { padding: 46px 60px 54px; }
+    .intro {
+      margin: 0 0 36px;
+      color: #4c5b6b;
+      font-size: 1.02rem;
+    }
+    .section { margin-top: 34px; }
+    .section h2 {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 0 0 18px;
+      color: var(--navy);
+      font-size: 1.12rem;
+      letter-spacing: -.02em;
+    }
+    .section h2::before {
+      content: "";
+      display: block;
+      width: 4px;
+      height: 20px;
+      background: var(--blue);
+      border-radius: 4px;
+    }
+    .timeline { display: grid; gap: 16px; }
+    .item {
+      display: grid;
+      grid-template-columns: 115px 1fr;
+      gap: 20px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--line);
+    }
+    .item:last-child { border-bottom: 0; padding-bottom: 0; }
+    .label { color: var(--muted); font-size: .9rem; }
+    .detail strong { display: block; font-weight: 700; }
+    .detail span { color: var(--muted); font-size: .92rem; }
+    .subjects { display: flex; flex-wrap: wrap; gap: 9px; }
+    .tag {
+      padding: 7px 13px;
+      background: #eef3f8;
+      color: #294b70;
+      border-radius: 999px;
+      font-size: .9rem;
+      font-weight: 600;
+    }
+    .philosophy {
+      padding: 22px 25px;
+      background: #f5f8fb;
+      border-left: 3px solid var(--blue);
+      border-radius: 0 10px 10px 0;
+      color: #435366;
+    }
+    footer {
+      padding: 24px 60px;
+      background: #f7f9fb;
+      border-top: 1px solid var(--line);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+    footer a { color: var(--navy); text-decoration: none; font-weight: 700; }
+    footer a:hover { text-decoration: underline; }
+    @media (max-width: 640px) {
+      .page { width: 100%; margin: 0; border-radius: 0; }
+      .hero { padding: 36px 25px; gap: 18px; }
+      .photo { flex-basis: 100px; width: 100px; height: 130px; font-size: .72rem; }
+      main { padding: 32px 25px 40px; }
+      footer { padding: 22px 25px; }
+      .item { grid-template-columns: 1fr; gap: 3px; }
+      .label { font-size: .82rem; }
+    }
+    @media print {
+      body { background: white; }
+      .page { width: 100%; margin: 0; box-shadow: none; border-radius: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">MATHEMATICS EDUCATOR</p>
+        <h1>홍길동</h1>
+        <p class="role">수학 강사 · 수학교육 석사</p>
+        <p class="headline">수학의 원리를 이해하고,<br>실력으로 성장하도록</p>
+      </div>
+      <div class="photo">
+        <!-- 사진 파일을 같은 폴더에 넣고 파일명을 profile.jpg로 바꾸세요. -->
+        <img src="profile.jpg" alt="강사 프로필 사진"
+             onerror="this.style.display='none'; this.parentElement.textContent='프로필 사진\nprofile.jpg';">
+      </div>
+    </header>
+
+    <main>
+      <p class="intro">
+        수학의 개념과 원리를 바탕으로 학생이 스스로 문제를 해결하는 힘을 기를 수 있도록 지도합니다.
+        수학 교육과 현장 지도 경험을 바탕으로 학생의 눈높이에 맞춘 수업을 지향합니다.
+      </p>
+
+      <section class="section">
+        <h2>학력</h2>
+        <div class="timeline">
+          <div class="item">
+            <div class="label">대학원 · 석사</div>
+            <div class="detail"><strong>한양대학교 교육대학원 수학교육과</strong><span>석사 졸업</span></div>
+          </div>
+          <div class="item">
+            <div class="label">대학교 · 학사</div>
+            <div class="detail"><strong>한양대학교 ERICA 응용수학과</strong><span>졸업</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>교육 경력</h2>
+        <div class="timeline">
+          <div class="item">
+            <div class="label">수학 지도</div>
+            <div class="detail"><strong>삼일중학교</strong><span>방과후 수학 지도</span></div>
+          </div>
+          <div class="item">
+            <div class="label">교습소 운영</div>
+            <div class="detail"><strong>송파 위례솔 수학교습소</strong><span>수학 지도 및 교습소 운영</span></div>
+          </div>
+          <div class="item">
+            <div class="label">전문 강의</div>
+            <div class="detail"><strong>산대특 국비교육과정</strong><span>Python · 인공지능 강의</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>지도 분야</h2>
+        <div class="subjects">
+          <span class="tag">초등 수학</span>
+          <span class="tag">중등 수학</span>
+          <span class="tag">고등 수학</span>
+          <span class="tag">개념 이해 및 문제 해결</span>
+        </div>
+        <p style="color:#667486;font-size:.85rem;margin-top:10px;">※ 실제 지도 가능한 학년 및 과목에 맞게 항목을 수정해 주세요.</p>
+      </section>
+
+      <section class="section">
+        <h2>교육 철학</h2>
+        <div class="philosophy">
+          정답을 찾는 방법만 전달하기보다, 문제를 이해하고 풀이 과정을 논리적으로 설명할 수 있도록 지도합니다.
+          학생 개개인의 이해도와 학습 수준을 살피며 기초 개념부터 탄탄하게 쌓아가는 수업을 중요하게 생각합니다.
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>수학 강사 프로필</span>
+      <span>연락처 <a href="tel:010-0000-0000">010-0000-0000</a> ·
+        <a href="mailto:your.email@example.com">your.email@example.com</a></span>
+    </footer>
+  </div>
+</body>
+</html>
